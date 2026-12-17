@@ -1,0 +1,38 @@
+body {
+    font-family: Inter; /* Семейство шрифтов */
+    font-size: 11px; /* Размер основного шрифта в <p></p>  */
+    background-color: #00ff2a; /* Цвет фона веб-страницы */
+    color: #FFFFFF; /* Цвет основного текста */ 
+    animation: color-change 3s infinite;
+}
+h1 {
+    color: #FD98FB; /* Цвет заголовка */
+    font-size: 24px; /* Размер шрифта в пунктах */
+    font-family: Inter; /* Семейство шрифтов */
+    animation: color-change 3s infinite;
+}
+h2 {
+    color: #D6FF6B;
+    font-size: 24px;
+    font-family: Inter;
+    animation: color-change 3s infinite;
+}
+li {
+    color: #ffffff;
+    font-size: 12px;
+    font-family: Inter;
+    animation: color-change 3s infinite;
+}
+@keyframes color-change {
+  0%   { color: rgb(255, 0, 0); }
+  50%  { color: rgb(0, 0, 255); }
+  100% { color: rgb(255, 255, 255); }
+}
+.container {
+  width: 4000px;
+  height: 2000px;
+  background-image: url('https://i.pinimg.com/originals/5a/7d/9e/5a7d9e8dddae4ad9828429f4c17aa733.jpg');
+  background-size: cover; /* размер одного повторяющегося изображения */
+  background-repeat: no-repeat; /* отображение только один раз без повторения */
+  background-position: center; /* центрирование изображения */
+}
